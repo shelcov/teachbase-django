@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.isort]
+line_length = 120
+lines_after_imports = 2
+multi_line_output = 5
+include_trailing_comma = true
+use_parentheses = true
+sections = ['FUTURE', 'STDLIB', 'THIRDPARTY', 'TEACHBASE', 'FIRSTPARTY', 'TESTS', 'LOCALFOLDER']
+known_teachbase = ['teachbase']
+known_first_party = ['teachbase.django']
+known_tests = ['tests']
+skip = ['migrations']
+skip_glob = ['venv*', '.*']
+
+[tool.pytest.ini_options]
+minversion = '7.0'
+pythonpath = ['.']
+testpaths = ['tests']
+addopts = [
+    '--strict-markers',
+    '--ds', 'tests.settings',
+]
+filterwarnings = [
+    'default',
+    'error',
+    "ignore:'cgi' is deprecated:DeprecationWarning:django.http.request",  # Django 4.0 на Python 3.11+
+]
+django_find_project = false
+
+[tool.tox]
+legacy_tox_ini = '''
+[tox]
+envlist =
+    {py38,py39,py310,py311}-{django40,django41,django42}
+    {py310,py311}-djangomain
+isolated_build = true
+
+[testenv]
+passenv = POSTGRES_*
+deps =
+    django40: django >= 4.0, < 4.1
+    django41: django >= 4.1, < 4.2
+    django42: django >= 4.2, < 4.3
+    djangomain: https://github.com/django/django/archive/refs/heads/main.tar.gz
+    -rrequirements/requirements.test.in
+commands = pytest {posargs}
+
+[testenv:check-migrations]
+setenv =
+    DJANGO_SETTINGS_MODULE = tests.settings
+    PYTHONWARNINGS = ignore:Got an error checking a consistent migration history
+deps =
+    psycopg2-binary
+    pillow
+commands = python -m django makemigrations --dry-run --check
+'''

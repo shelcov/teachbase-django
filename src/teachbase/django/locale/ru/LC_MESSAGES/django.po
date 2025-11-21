@@ -1,0 +1,935 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-03-04 22:58-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: apps/courses/apps.py
+msgctxt "app:courses"
+msgid "Courses"
+msgstr "Курсы"
+
+#: apps/courses/models.py apps/customfields/models.py
+#: apps/eduprograms/models.py apps/labels/models.py
+#: apps/offlineevents/models.py apps/programs/models.py
+#: apps/usercustomfields/admin.py apps/webinars/models.py
+msgid "Name"
+msgstr "Название"
+
+#: apps/courses/models.py apps/offlineevents/models.py apps/programs/models.py
+#: apps/webinars/models.py
+msgid "Description"
+msgstr "Описание"
+
+#: apps/courses/models.py apps/eduprograms/models.py apps/programs/models.py
+msgid "Thumb image"
+msgstr "Миниатюра обложки"
+
+#: apps/courses/models.py apps/programs/models.py
+msgid "Cover image"
+msgstr "Обложка"
+
+#: apps/courses/models.py apps/eduprograms/models.py
+msgid "Total score"
+msgstr "Общий балл"
+
+#: apps/courses/models.py
+msgid "Total tasks"
+msgstr ""
+
+#: apps/courses/models.py apps/webinars/models.py
+msgid "Duration"
+msgstr ""
+
+#: apps/courses/models.py apps/coursestats/admin.py apps/eduprograms/models.py
+msgctxt "model:courses.Course"
+msgid "Course"
+msgstr "Курс"
+
+#: apps/courses/models.py
+msgctxt "model:courses.Course"
+msgid "Courses"
+msgstr "Курсы"
+
+#: apps/courses/models.py apps/customfields/models.py
+#: apps/eduprograms/models.py apps/programs/models.py
+msgid "Position"
+msgstr "Позиция"
+
+#: apps/courses/models.py
+msgid "Draft"
+msgstr "Черновик"
+
+#: apps/courses/models.py apps/coursestats/admin.py
+msgctxt "model:courses.CourseSection"
+msgid "Course section"
+msgstr "Раздел курса"
+
+#: apps/courses/models.py
+msgctxt "model:courses.CourseSection"
+msgid "Course sections"
+msgstr "Разделы курса"
+
+#: apps/courses/models.py
+msgctxt "Course entity type"
+msgid "material"
+msgstr "материал"
+
+#: apps/courses/models.py
+msgctxt "Course entity type"
+msgid "quiz"
+msgstr "тестирование"
+
+#: apps/courses/models.py
+msgctxt "Course entity type"
+msgid "task"
+msgstr "задание"
+
+#: apps/courses/models.py
+msgctxt "Course entity type"
+msgid "SCORM"
+msgstr "SCORM"
+
+#: apps/courses/models.py
+msgctxt "Course entity type"
+msgid "poll"
+msgstr "опрос"
+
+#: apps/courses/models.py apps/coursestats/models.py
+msgid "Entity type"
+msgstr "Тип элемента"
+
+#: apps/courses/models.py apps/coursestats/models.py
+msgctxt "model:courses.CourseEntity"
+msgid "Course entity"
+msgstr "Элемент курса"
+
+#: apps/courses/models.py
+msgctxt "model:courses.CourseEntity"
+msgid "Course entities"
+msgstr "Элементы курса"
+
+#: apps/courses/models.py
+msgctxt "Access type"
+msgid "open"
+msgstr "открытый"
+
+#: apps/courses/models.py
+msgctxt "Access type"
+msgid "privy"
+msgstr "по записи"
+
+#: apps/courses/models.py
+msgctxt "Access type"
+msgid "authorized"
+msgstr "только авторизованным"
+
+#: apps/courses/models.py apps/programs/models.py
+msgctxt "Navigation"
+msgid "free"
+msgstr "свободное"
+
+#: apps/courses/models.py apps/programs/models.py
+msgctxt "Navigation"
+msgid "sequential"
+msgstr "последовательное"
+
+#: apps/courses/models.py apps/programs/models.py
+msgctxt "Navigation"
+msgid "interval"
+msgstr "интервальное"
+
+#: apps/courses/models.py
+msgctxt "Deadline type"
+msgid "hard"
+msgstr ""
+
+#: apps/courses/models.py
+msgctxt "Deadline type"
+msgid "soft"
+msgstr ""
+
+#: apps/courses/models.py apps/eduprograms/models.py
+#: apps/offlineevents/models.py apps/programs/models.py apps/webinars/models.py
+msgid "Started at"
+msgstr "Дата начала"
+
+#: apps/courses/models.py apps/eduprograms/models.py
+#: apps/offlineevents/models.py apps/programs/models.py apps/webinars/models.py
+msgid "Finished at"
+msgstr "Дата завершения"
+
+#: apps/courses/models.py apps/eduprograms/models.py
+#: apps/offlineevents/models.py apps/webinars/models.py
+msgid "Access type"
+msgstr "Тип доступа"
+
+#: apps/courses/models.py apps/programs/models.py
+msgid "Infinitely"
+msgstr ""
+
+#: apps/courses/models.py
+msgid "Period"
+msgstr ""
+
+#: apps/courses/models.py apps/eduprograms/models.py apps/programs/models.py
+msgid "Navigation"
+msgstr "Прохождение"
+
+#: apps/courses/models.py apps/offlineevents/models.py apps/programs/models.py
+msgid "Finished"
+msgstr "Завершено"
+
+#: apps/courses/models.py
+msgid "Deadline type"
+msgstr "Тип дедлайна"
+
+#: apps/courses/models.py
+msgid "Deadline is coming soon"
+msgstr "Скоро дедлайн"
+
+#: apps/courses/models.py
+msgid "Apply URL"
+msgstr ""
+
+#: apps/courses/models.py apps/coursestats/models.py apps/eduprograms/models.py
+#: apps/programs/models.py
+msgctxt "model:courses.CourseSession"
+msgid "Course session"
+msgstr "Поток обучения"
+
+#: apps/courses/models.py
+msgctxt "model:courses.CourseSession"
+msgid "Course sessions"
+msgstr "Потоки обучения"
+
+#: apps/coursestats/admin.py
+msgid "Progress"
+msgstr "Прогресс"
+
+#: apps/coursestats/admin.py
+msgid "％ complete"
+msgstr "％ завершено"
+
+#: apps/coursestats/admin.py apps/coursestats/models.py
+msgid "User score"
+msgstr "Балл пользователя"
+
+#: apps/coursestats/admin.py apps/coursestats/models.py
+msgid "User progress"
+msgstr "Прогресс пользователя"
+
+#: apps/coursestats/apps.py
+msgctxt "app:coursestats"
+msgid "Course stats"
+msgstr "Статистика обучения"
+
+#: apps/coursestats/models.py apps/offlineevents/models.py
+#: apps/usercustomfields/models.py apps/userlabels/models.py
+#: apps/users/models.py apps/webinars/models.py
+msgctxt "model:users.User"
+msgid "User"
+msgstr "Пользователь"
+
+#: apps/coursestats/models.py
+msgid "Is completed"
+msgstr "Завершено"
+
+#: apps/coursestats/models.py
+msgid "Is completed successfully"
+msgstr "Завершено успешно"
+
+#: apps/coursestats/models.py
+msgid "Time spent"
+msgstr "Затрачено времени"
+
+#: apps/coursestats/models.py
+msgid "Percentage of the maximum score"
+msgstr "Процент максимального балла"
+
+#: apps/coursestats/models.py
+msgid "Percentage of the maximum progress"
+msgstr "Процент максимального прогресса"
+
+#: apps/coursestats/models.py
+msgid "Certificate file"
+msgstr "Сертификат"
+
+#: apps/coursestats/models.py
+msgid "User’s last activity"
+msgstr "Время последней активности пользователя"
+
+#: apps/coursestats/models.py
+msgctxt "model:coursestats.UserCourseSessionStat"
+msgid "User course session stat"
+msgstr "Статистика потока обучения пользователя"
+
+#: apps/coursestats/models.py
+msgctxt "model:coursestats.UserCourseSessionStat"
+msgid "User course session stats"
+msgstr "Статистика потоков обучения пользователей"
+
+#: apps/coursestats/models.py
+msgid "Is effective"
+msgstr "Действительный"
+
+#: apps/coursestats/models.py
+msgctxt "model:coursestats.UserCourseEntityStat"
+msgid "User course entity stat"
+msgstr "Статистика элемента курса пользователя"
+
+#: apps/coursestats/models.py
+msgctxt "model:coursestats.UserCourseEntityStat"
+msgid "User course entity stats"
+msgstr "Статистика элементов курсов пользователей"
+
+#: apps/customfields/apps.py
+msgctxt "app:customfields"
+msgid "Custom fields"
+msgstr "Дополнительные поля"
+
+#: apps/customfields/models.py
+msgctxt "Custom field type"
+msgid "string"
+msgstr "короткий текст"
+
+#: apps/customfields/models.py
+msgctxt "Custom field type"
+msgid "number"
+msgstr "число"
+
+#: apps/customfields/models.py
+msgctxt "Custom field type"
+msgid "date"
+msgstr "дата"
+
+#: apps/customfields/models.py apps/usercustomfields/admin.py
+msgid "Type"
+msgstr "Тип"
+
+#: apps/customfields/models.py
+msgctxt "Custom field"
+msgid "Visible"
+msgstr "Видимое"
+
+#: apps/customfields/models.py
+msgctxt "Custom field"
+msgid "Editable"
+msgstr "Редактируемое"
+
+#: apps/customfields/models.py apps/usercustomfields/models.py
+msgctxt "model:customfields.CustomField"
+msgid "Custom field"
+msgstr "Дополнительное поле"
+
+#: apps/customfields/models.py
+msgctxt "model:customfields.CustomField"
+msgid "Custom fields"
+msgstr "Дополнительные поля"
+
+#: apps/eduprograms/apps.py
+msgctxt "app:eduprograms"
+msgid "Programs"
+msgstr "Программы"
+
+#: apps/eduprograms/models.py
+msgid "Archived"
+msgstr "Архивировано"
+
+#: apps/eduprograms/models.py
+msgid "Success score"
+msgstr "Проходной балл"
+
+#: apps/eduprograms/models.py
+msgid "Icon image"
+msgstr "Обложка"
+
+#: apps/eduprograms/models.py apps/programs/models.py
+msgid "Background image"
+msgstr "Фоновое изображение"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgram"
+msgid "Program"
+msgstr "Программа"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgram"
+msgid "Programs"
+msgstr "Программы"
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgram item type"
+msgid "course"
+msgstr "курс"
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgram item type"
+msgid "webinar"
+msgstr "вебинар"
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgram item type"
+msgid "offline event"
+msgstr "мероприятие"
+
+#: apps/eduprograms/models.py
+msgid "Item type"
+msgstr "Тип элемента"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgramItem"
+msgid "Program item"
+msgstr "Элемент программы"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgramItem"
+msgid "Program items"
+msgstr "Элементы программы"
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession navigation"
+msgid "free"
+msgstr ""
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession navigation"
+msgid "time sequential"
+msgstr ""
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession navigation"
+msgid "result sequential"
+msgstr ""
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession navigation"
+msgid "progress sequential"
+msgstr ""
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession state"
+msgid "planned"
+msgstr ""
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession state"
+msgid "current"
+msgstr ""
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession state"
+msgid "archived"
+msgstr ""
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession access type"
+msgid "open"
+msgstr "открытый"
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession access type"
+msgid "privy"
+msgstr "по записи"
+
+#: apps/eduprograms/models.py
+msgctxt "EduProgramSession access type"
+msgid "authorized"
+msgstr "только авторизованным"
+
+#: apps/eduprograms/models.py apps/webinars/models.py
+msgid "State"
+msgstr "Состояние"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgramSession"
+msgid "Program session"
+msgstr "Поток программы"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgramSession"
+msgid "Program sessions"
+msgstr "Потоки программы"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgramSessionItem"
+msgid "Program session item"
+msgstr "Элемент потока программы"
+
+#: apps/eduprograms/models.py
+msgctxt "model:eduprograms.EduProgramSessionItem"
+msgid "Program session items"
+msgstr "Элементы потока программы"
+
+#: apps/labels/apps.py
+msgctxt "app:labels"
+msgid "Labels"
+msgstr "Лейблы"
+
+#: apps/labels/models.py apps/userlabels/admin.py
+msgctxt "model:labels.LabelGroup"
+msgid "Group"
+msgstr "Группа"
+
+#: apps/labels/models.py
+msgctxt "model:labels.LabelGroup"
+msgid "Groups"
+msgstr "Группы"
+
+#: apps/labels/models.py apps/userlabels/admin.py apps/userlabels/models.py
+msgctxt "model:labels.Label"
+msgid "Subgroup"
+msgstr "Подгруппа"
+
+#: apps/labels/models.py
+msgctxt "model:labels.Label"
+msgid "Subgroups"
+msgstr "Подгруппы"
+
+#: apps/offlineevents/apps.py
+msgctxt "app:events"
+msgid "Events"
+msgstr "Мероприятия"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "Access type"
+#| msgid "privy"
+msgctxt "OfflineEvent access type"
+msgid "privy"
+msgstr "по записи"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "Access type"
+#| msgid "authorized"
+msgctxt "OfflineEvent access type"
+msgid "authorized"
+msgstr "только авторизованным"
+
+#: apps/offlineevents/models.py
+msgid "Participates count"
+msgstr "Количество участников"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgid "Total score"
+msgid "Max score"
+msgstr "Общий балл"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgid "Personal info"
+msgid "External link"
+msgstr "Внешняя ссылка"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:offlineevents.OfflineEvents"
+msgid "Offline event"
+msgstr "Мероприятие"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:offlineevents.OfflineEvents"
+msgid "Offline events"
+msgstr "Мероприятия"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:events.OfflineEvent"
+msgid "OfflineEvent"
+msgstr "оффлайн мероприятие"
+
+#: apps/offlineevents/models.py
+msgid "Is late"
+msgstr "Опоздал"
+
+#: apps/offlineevents/models.py
+msgid "Has attended"
+msgstr "Посетил"
+
+#: apps/offlineevents/models.py
+msgid "Score"
+msgstr "Оценка"
+
+#: apps/offlineevents/models.py
+msgid "Comment"
+msgstr "Коммент"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:events.OfflineEventsStats"
+msgid "Offline event stat"
+msgstr "статистика мероприятия"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:events.OfflineEventsStats"
+msgid "Offline events stats"
+msgstr "статистика мероприятия"
+
+#: apps/offlineevents/models.py
+msgctxt "OfflineEvent participant"
+msgid "listener"
+msgstr "Слушатель"
+
+#: apps/offlineevents/models.py
+msgctxt "OfflineEvent participant"
+msgid "moderator"
+msgstr "Спикер/Модератор"
+
+#: apps/offlineevents/models.py apps/webinars/models.py
+#, fuzzy
+#| msgid "Role ID"
+msgid "Role"
+msgstr "ID роли"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:events.OfflineEventParticipant"
+msgid "Offline event participant"
+msgstr "Участник"
+
+#: apps/offlineevents/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:events.OfflineEventParticipant"
+msgid "Offline event participants"
+msgstr "Участники"
+
+#: apps/programs/apps.py
+msgctxt "app:programs"
+msgid "Programs"
+msgstr "Программы"
+
+#: apps/programs/models.py
+msgid "Program navigation"
+msgstr "Прохождение программы"
+
+#: apps/programs/models.py
+msgctxt "model:programs.Program"
+msgid "Program"
+msgstr "Программа"
+
+#: apps/programs/models.py
+msgctxt "model:programs.Program"
+msgid "Programs"
+msgstr "Программы"
+
+#: apps/programs/models.py
+msgctxt "model:programs.ProgramSession"
+msgid "Program session"
+msgstr "Поток программы"
+
+#: apps/programs/models.py
+msgctxt "model:programs.ProgramSession"
+msgid "Program sessions"
+msgstr "Потоки программы"
+
+#: apps/usercustomfields/admin.py apps/usercustomfields/models.py
+msgctxt "Custom field"
+msgid "value"
+msgstr "значение"
+
+#: apps/usercustomfields/apps.py
+msgctxt "app:usercustomfields"
+msgid "User custom fields"
+msgstr "Дополнительные поля пользователя"
+
+#: apps/usercustomfields/models.py
+msgctxt "model:usercustomfields.UserCustomField"
+msgid "User custom field"
+msgstr "Дополнительное поле пользователя"
+
+#: apps/usercustomfields/models.py
+msgctxt "model:usercustomfields.UserCustomField"
+msgid "User custom fields"
+msgstr "Дополнительные поля пользователя"
+
+#: apps/usercustomfields/utils.py
+msgctxt "Custom field"
+msgid "<invalid value>"
+msgstr "<некорректное значение>"
+
+#: apps/userlabels/apps.py
+msgctxt "app:userlabels"
+msgid "User labels"
+msgstr "Лейблы пользователя"
+
+#: apps/userlabels/models.py
+msgctxt "model:userlabels.UserLabel"
+msgid "User label"
+msgstr "Лейбл пользователя"
+
+#: apps/userlabels/models.py
+msgctxt "model:userlabels.UserLabel"
+msgid "User labels"
+msgstr "Лейблы пользователя"
+
+#: apps/users/admin.py
+msgid "Personal info"
+msgstr "Персональные данные"
+
+#: apps/users/admin.py
+msgid "Settings"
+msgstr "Настройки"
+
+#: apps/users/admin.py
+msgid "Important dates"
+msgstr "Даты"
+
+#: apps/users/apps.py
+msgctxt "app:users"
+msgid "Users"
+msgstr "Пользователи"
+
+#: apps/users/models.py
+msgid "Phone"
+msgstr "Телефон"
+
+#: apps/users/models.py
+msgid "Role ID"
+msgstr "ID роли"
+
+#: apps/users/models.py
+msgctxt "model:users.User"
+msgid "Users"
+msgstr "Пользователи"
+
+#: apps/webinars/apps.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "webinar"
+msgctxt "app:webinars"
+msgid "Webinars"
+msgstr "вебинар"
+
+#: apps/webinars/models.py
+msgctxt "Webinar state"
+msgid "waiting"
+msgstr ""
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgid "Started at"
+msgctxt "Webinar state"
+msgid "started"
+msgstr "Дата начала"
+
+#: apps/webinars/models.py
+msgctxt "Webinar state"
+msgid "failure"
+msgstr ""
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgid "Finished"
+msgctxt "Webinar state"
+msgid "finished"
+msgstr "Завершено"
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgid "Is completed"
+msgctxt "Webinar state"
+msgid "completed"
+msgstr "Завершено"
+
+#: apps/webinars/models.py
+msgctxt "Webinar state"
+msgid "overdue"
+msgstr ""
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "Access type"
+#| msgid "open"
+msgctxt "Webinar access type"
+msgid "open"
+msgstr "открытый"
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "Access type"
+#| msgid "privy"
+msgctxt "Webinar access type"
+msgid "privy"
+msgstr "по записи"
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "Access type"
+#| msgid "authorized"
+msgctxt "Webinar access type"
+msgid "authorized"
+msgstr "только авторизованным"
+
+#: apps/webinars/models.py
+msgctxt "Webinar frequency"
+msgid "one_time"
+msgstr ""
+
+#: apps/webinars/models.py
+msgctxt "Webinar frequency"
+msgid "permanent"
+msgstr ""
+
+#: apps/webinars/models.py
+msgctxt "Webinar frequency"
+msgid "recurring"
+msgstr ""
+
+#: apps/webinars/models.py
+msgid "Icon url"
+msgstr ""
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgid "Background image"
+msgid "Background url"
+msgstr "Фоновое изображение"
+
+#: apps/webinars/models.py
+msgid "Password"
+msgstr ""
+
+#: apps/webinars/models.py
+msgid "Provider"
+msgstr ""
+
+#: apps/webinars/models.py
+msgid "Webinar frequency"
+msgstr ""
+
+#: apps/webinars/models.py
+msgid "Room pin"
+msgstr ""
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgid "Time spent"
+msgid "Time Zone"
+msgstr "Затрачено времени"
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgid "Personal info"
+msgid "External ID"
+msgstr "Внешняя ссылка"
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "webinar"
+msgctxt "model:webinars.Webinar"
+msgid "Webinar"
+msgstr "вебинар"
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "webinar"
+msgctxt "model:webinars.Webinar"
+msgid "Webinars"
+msgstr "вебинар"
+
+#: apps/webinars/models.py
+msgid "Join URL"
+msgstr ""
+
+#: apps/webinars/models.py
+msgctxt "model:webinars.WebinarPersonalLink"
+msgid "Webinar personal link"
+msgstr ""
+
+#: apps/webinars/models.py
+msgctxt "model:webinars.WebinarPersonalLink"
+msgid "Webinar personal links"
+msgstr ""
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "OfflineEvent participant"
+#| msgid "listener"
+msgctxt "Webinar participant"
+msgid "listener"
+msgstr "Слушатель"
+
+#: apps/webinars/models.py
+msgctxt "Webinar participant"
+msgid "presenter"
+msgstr ""
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:webinars.WebinarParticipant"
+msgid "Webinar participant"
+msgstr "Участник"
+
+#: apps/webinars/models.py
+#, fuzzy
+#| msgctxt "EduProgram item type"
+#| msgid "offline event"
+msgctxt "model:webinars.WebinarParticipant"
+msgid "Webinar participants"
+msgstr "Участники"
+
+#: apps/webinars/models.py
+msgctxt "model:webinars.WebinarUserStat"
+msgid "Aggregated webinar user stat"
+msgstr ""
+
+#: apps/webinars/models.py
+msgctxt "model:webinars.WebinarUserStat"
+msgid "Aggregated webinar users stats"
+msgstr ""
+
+#: models.py
+msgid "Teachbase ID"
+msgstr "Teachbase ID"
+
+#: models.py
+msgid "Teachbase metadata"
+msgstr "Метаданные Teachbase"
+
+#: models.py
+msgid "Deleted from Teachbase"
+msgstr "Удалено в Teachbase"
+
+#: models.py
+msgid "Created at"
+msgstr "Создано"
+
+#: models.py
+msgid "Updated at"
+msgstr "Обновлено"

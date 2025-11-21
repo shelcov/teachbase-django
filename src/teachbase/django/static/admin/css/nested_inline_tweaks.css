@@ -1,0 +1,69 @@
+/* dark theme fixes: https://github.com/s-block/django-nested-inline/pull/125 */
+
+.form-row {
+    border-bottom: 1px solid var(--hairline-color);
+}
+
+label {
+    color: var(--body-fg);
+}
+
+.required label, label.required {
+    color: var(--body-fg);
+}
+
+fieldset.collapsed h2 {
+    background: var(--darkened-bg);
+    color: var(--body-quiet-color);
+}
+
+.submit-row {
+    background: var(--darkened-bg);
+    border: 1px solid var(--hairline-color);
+}
+
+.inline-group {
+    border: 1px solid var(--darkened-bg);
+}
+
+.inline-related h3 {
+    background: var(--darkened-bg);
+    border-bottom: 1px solid var(--hairline-color);
+}
+
+.inline-related fieldset {
+    background: var(--body-bg);
+}
+
+.inline-related fieldset.module h3 {
+    background: var(--darkened-bg);
+    color: var(--hairline-color);
+}
+
+.inline-group .tabular > fieldset.module {
+    border-bottom: 1px solid var(--hairline-color);
+}
+
+.inline-group .tabular td.original p {
+    color: var(--body-quiet-color);
+}
+
+.inline-group .tabular tr.add-row td {
+    color: var(--body-quiet-color);
+    border-bottom: 1px solid var(--hairline-color);
+    background-color: var(--darkened-bg);
+}
+
+.nested-inline-bottom-border {
+    border-bottom: 1px solid var(--hairline-color);
+}
+
+/* additional fixes for dark theme */
+
+.no-bottom-border.row1 > td {
+    border-bottom: solid var(--border-color) 1px;
+}
+
+.no-bottom-border.row2 > td {
+    border-bottom: solid var(--border-color) 1px;
+}

@@ -1,0 +1,13 @@
+-c requirements.txt
+-r requirements.lint.in
+-r requirements.test.in
+
+pip-tools==6.6.2
+tox
+build
+
+# Демо-проект
+django >= 4.0, < 4.1
+django-extensions
+django-nested-inline
+teachbase-client

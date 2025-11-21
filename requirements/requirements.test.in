@@ -1,0 +1,10 @@
+pytest
+pytest-randomly
+pytest-django
+pytest-factoryboy
+faker
+
+backports.zoneinfo ; python_version<'3.9'
+
+psycopg2-binary
+pillow
